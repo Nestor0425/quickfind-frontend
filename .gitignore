@@ -9,8 +9,8 @@ lerna-debug.log*
 
 # Env files (frontend)
 .env
-.env.development
-.env.production
+.env.*
+!.env.example
 
 node_modules
 dist
